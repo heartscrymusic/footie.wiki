@@ -1,4 +1,4 @@
-Welcome to the footie wiki!
+# Design Notes
 
 For a 2 stomp, two expression based system ->
 
