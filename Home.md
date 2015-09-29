@@ -11,3 +11,5 @@ Each stomp gets a 2pin jst male/female:
 http://www.ebay.com/itm/50-SETS-Mini-Micro-JST-2-0-PH-2-Pin-Connector-plug-with-Wires-Cables-120MM-/231586446097?hash=item35eba0bb11
 
 Each footie2x1 gets also have a 4pin just for the expression pedel jack
+
+http://www.ebay.com/itm/171756356435
