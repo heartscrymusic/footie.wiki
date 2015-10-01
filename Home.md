@@ -1,3 +1,7 @@
+# Links
+
+[[EmbeddedMidi Docs]]
+
 # Design Notes
 
 Footie2x1 design:
