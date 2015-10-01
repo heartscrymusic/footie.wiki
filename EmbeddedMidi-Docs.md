@@ -17,6 +17,9 @@ https://github.com/espruino/Espruino/blob/master/README_Building.md
 Note: the following for setup
 
 1 Download Vagrant (www.vagrantup.com)
+
 2 Install
+
 3 In terminal run "vagrant plugin install vagrant-auto_network"
+
 4 Then run "vagrant up"
